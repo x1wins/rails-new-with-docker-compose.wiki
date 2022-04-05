@@ -1,0 +1,12 @@
+* Category-Post-Comment
+```bash
+docker-compose run --no-deps web rails g scaffold category title:string published:boolean user:references 
+docker-compose run --no-deps web rails g scaffold post title:string body:text published:boolean user:references category:references
+docker-compose run --no-deps web rails g scaffold comment body:string post:references published:boolean user:references
+```
+
+```ruby
+add_column :category, :disabled, :published, default: true
+add_column :post, :disabled, :published, default: true
+add_column :comment, :disabled, :published, default: true
+```
