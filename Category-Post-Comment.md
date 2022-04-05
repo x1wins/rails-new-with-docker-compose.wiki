@@ -10,3 +10,5 @@ add_column :category, :disabled, :published, default: true
 add_column :post, :disabled, :published, default: true
 add_column :comment, :disabled, :published, default: true
 ```
+
+https://gist.github.com/cdesch/2f8de645cad1d83aa251c0a20b0f7097
