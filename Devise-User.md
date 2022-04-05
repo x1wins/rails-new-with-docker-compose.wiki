@@ -24,7 +24,7 @@ gem 'devise-bootstrap-views', '~> 1.0'
 docker-compose run --no-deps web rails generate devise:views:bootstrap_templates
 ```
 
-### Onwership
+### Ownership
 > https://github.com/x1wins/tutorial-rails-rest-api#authorize
 ```ruby
     class ApplicationController < ActionController::API
