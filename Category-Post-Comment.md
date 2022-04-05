@@ -1,4 +1,4 @@
-* Category-Post-Comment
+### Category-Post-Comment
 ```bash
 docker-compose run --no-deps web rails g scaffold category title:string published:boolean user:references 
 docker-compose run --no-deps web rails g scaffold post title:string body:text published:boolean user:references category:references
@@ -11,4 +11,7 @@ add_column :post, :disabled, :published, default: true
 add_column :comment, :disabled, :published, default: true
 ```
 
-https://gist.github.com/cdesch/2f8de645cad1d83aa251c0a20b0f7097
+> https://gist.github.com/cdesch/2f8de645cad1d83aa251c0a20b0f7097
+
+### Ownership
+> https://github.com/x1wins/rails-new-with-docker-compose/wiki/Devise-User#ownership
