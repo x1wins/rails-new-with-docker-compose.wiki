@@ -11,6 +11,10 @@ add_column :post, :disabled, :published, default: true
 add_column :comment, :disabled, :published, default: true
 ```
 
+```bash
+docker-compose run --no-deps web rails db:migrate
+```
+
 > https://gist.github.com/cdesch/2f8de645cad1d83aa251c0a20b0f7097
 
 ### Ownership
