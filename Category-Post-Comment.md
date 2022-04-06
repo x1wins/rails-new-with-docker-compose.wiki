@@ -1,4 +1,9 @@
-### Category-Post-Comment
+### Scaffold with bootstrap
+```bash
+docker-compose run --no-deps web bundle show railties
+```
+
+### Scaffolding 
 ```bash
 docker-compose run --no-deps web rails g scaffold category title:string published:boolean user:references 
 docker-compose run --no-deps web rails g scaffold post title:string body:text published:boolean user:references category:references
