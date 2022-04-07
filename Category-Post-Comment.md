@@ -2,6 +2,7 @@
 ```bash
 docker-compose run --no-deps web bundle show railties
 ```
+> https://dev.to/kbed/build-great-views-fast-custom-view-scaffolding-on-rails-with-bootstrap-4-4m73
 
 ### Scaffolding 
 ```bash
